@@ -32,7 +32,7 @@ Zákon má článkovú štruktúru. Čl. I obsahuje samotný atómový zákon č
 8. **Deviata časť – Spoločné, prechodné a záverečné ustanovenia (§ 35 – § 38)** – procesné ustanovenia, transpozičná a notifikačná doložka, prechodné ustanovenia k jednotlivým zmenám, zrušovacie ustanovenia.
 9. **Prílohy** – dokumentácia jadrových zariadení (príloha č. 1), dokumentácia k preprave, dovozu a vývozu (príloha č. 2), regulované povolania v jadrovej oblasti (príloha č. 3) a zoznam preberaných aktov EÚ (príloha č. 4).
 
-Siedma časť (§ 30) ani Čl. IV a Čl. V sa v komentovanom konsolidovanom znení nenachádzajú.
+Siedma časť zákona, § 30 ani Čl. IV a Čl. V sa v komentovanom konsolidovanom znení nenachádzajú.
 
 ## Členenie komentára
 
